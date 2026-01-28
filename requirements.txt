@@ -1,0 +1,8 @@
+ollama
+deep-translator
+customtkinter
+pyperclip
+langdetect
+pystray
+Pillow
+darkdetect

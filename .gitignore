@@ -1,0 +1,32 @@
+# Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Specific
+config.json
+config_local.json
+
+# IDEs
+.idea/
+.vscode/
+.agent/
+
+# Build and Distribution
+build/
+dist/
+*.spec
+
+# Large Binaries / Installers
+OllamaSetup.exe
+
+# OS specific
+.DS_Store
+Thumbs.db
